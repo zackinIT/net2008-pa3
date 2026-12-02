@@ -1,9 +1,6 @@
-nano .gitignore
-
 .terraform/
 *.tfstate
 *.tfstate.*
 __pycache__/
 *.pyc
-
 
